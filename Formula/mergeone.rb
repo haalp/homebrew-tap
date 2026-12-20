@@ -1,29 +1,29 @@
-# mergeone v0.9.0 — sha256 values from the release's checksums.txt (signed keyless with Sigstore).
+# mergeone v0.9.1 — sha256 values from the release's checksums.txt (signed keyless with Sigstore).
 #   brew install haalp/tap/mergeone
 class Mergeone < Formula
   desc "Merge gateway: typed decisions from a small model, a policy you own, pass/hold/block; never merges"
   homepage "https://mergeone.dev"
-  version "0.9.0"
+  version "0.9.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/haalp/mergeone/releases/download/v#{version}/mergeone_darwin_arm64.tar.gz"
-      sha256 "9e68722e78217e407dee03dce4e356c1a411f6440179216bcdf880a7afcab42c"
+      sha256 "bb2efc7dea5d5bf848c4f5d0b582c14b1c2ba4299b87d9e1e756d7e15e7dab65"
     end
     on_intel do
       url "https://github.com/haalp/mergeone/releases/download/v#{version}/mergeone_darwin_amd64.tar.gz"
-      sha256 "771e25e0336b3ebf2befe44c22449d0ede14a77a747920985d798ad284dd3093"
+      sha256 "39e65710a32b87923094319d8e61b7a97ea3221159f52b070916694314924ca7"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/haalp/mergeone/releases/download/v#{version}/mergeone_linux_arm64.tar.gz"
-      sha256 "3e8b6360aa5e332b4cb8b5f1a184925049c4f8e281831477c7e92da73bef5336"
+      sha256 "541d379232818dd47f3dfc4f6df96a8ab8896c83b2c97860f5147f1084d6a594"
     end
     on_intel do
       url "https://github.com/haalp/mergeone/releases/download/v#{version}/mergeone_linux_amd64.tar.gz"
-      sha256 "3406a706b0abecd53bcc5635d78af150b47cfc4b5437ae770a93143a9701f7f0"
+      sha256 "c9af21bcbb2554dcc461d1274a4d2b49422cbb1afcd7b262a82062d23ab3f0a1"
     end
   end
 

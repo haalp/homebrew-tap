@@ -2,8 +2,8 @@
 class Paint2blood < Formula
   desc "Ports Python, Go, TypeScript and Rust to Blood, checked against the original"
   homepage "https://paint2blood.dev"
-  url "https://github.com/haalp/paint2blood/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "53c18f527cec05c4d26ae30fd4bd43bf81673ed2cf7c25f156406d9561fd9a63"
+  url "https://github.com/haalp/paint2blood/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "5a2fe75fdb299520d7b6398d9499d404376475b4c118408da108e1a84feae0b9"
   license "MIT"
 
   def install
@@ -22,3 +22,4 @@ class Paint2blood < Formula
     assert_path_exists libexec/"package.blood"
   end
 end
+

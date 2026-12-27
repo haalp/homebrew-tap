@@ -2,8 +2,8 @@
 class Paint2blood < Formula
   desc "Ports Python, Go, TypeScript and Rust to Blood, checked against the original"
   homepage "https://paint2blood.dev"
-  url "https://github.com/haalp/paint2blood/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "e0ee9705d9bbf54e4c4e9d81d5c853cbfb903c91ad7dbee17126e13fb0ecc162"
+  url "https://github.com/haalp/paint2blood/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "c6a90fa0bec3e1225d72b408cd1d29605476776f994e8bcd0bfa4a88dd276804"
   license "MIT"
 
   def install
